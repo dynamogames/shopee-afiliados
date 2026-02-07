@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achadinhos Shopee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{background:#0b0b0b;color:#fff}
+
+.hero{
+  text-align:center;
+  padding:70px 20px;
+  background:radial-gradient(circle,#ff6a00 0%,#0b0b0b 55%);
+}
+.hero h1{font-size:2.6rem;font-weight:800}
+.hero span{color:#ffcc00}
+.hero p{margin:15px auto 30px;color:#ccc;max-width:480px}
+.hero button{
+  padding:15px 38px;border:0;border-radius:40px;
+  background:linear-gradient(135deg,#ff6a00,#ffcc00);
+  font-weight:700;cursor:pointer
+}
+
+.products{
+  padding:30px 15px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#141414;border-radius:18px;padding:14px;
+  position:relative;transition:.3s
+}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;border-radius:14px}
+.card h2{font-size:1.05rem;margin:10px 0 5px}
+.card p{font-size:.8rem;color:#aaa}
+.rating{color:#ffcc00;font-size:.75rem;margin:5px 0}
+
+.price{margin:8px 0}
+.old{color:#777;text-decoration:line-through;font-size:.75rem}
+.new{color:#ffcc00;font-size:1.3rem;font-weight:700;margin-left:6px}
+
+.card a{
+  display:block;margin-top:10px;padding:12px;
+  text-align:center;border-radius:30px;
+  background:linear-gradient(135deg,#ff6a00,#ffcc00);
+  color:#000;font-weight:700;text-decoration:none
+}
+
+.tag{
+  position:absolute;top:10px;left:10px;
+  background:#ff6a00;padding:4px 10px;
+  border-radius:20px;font-size:.65rem;font-weight:700
+}
+.hot{background:red}
+
+footer{
+  text-align:center;padding:25px;color:#666;font-size:.75rem
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>ACHADINHOS <span>SHOPEE</span></h1>
+  <p>Produtos úteis, bem avaliados e com ótimo preço</p>
+  <button onclick="document.querySelector('.products').scrollIntoView({behavior:'smooth'})">
+    🔥 VER OFERTAS
+  </button>
+</header>
+
+<section class="products">
+
+  <!-- CAIXA DE SOM -->
+  <div class="card">
+    <div class="tag hot">TOP 9</div>
+    <img src="https://via.placeholder.com/400">
+    <h2>Caixa de Som Bluetooth 30W RGB</h2>
+    <p>Bluetooth • USB • FM • TWS • LED RGB</p>
+    <div class="rating">⭐ 4,8 • 54,2 mil avaliações</div>
+    <div class="price">
+      <span class="old">R$299</span>
+      <span class="new">R$99,97</span>
+    </div>
+    <a href="SEU_LINK_AFILIADO" target="_blank">COMPRAR NA SHOPEE</a>
+  </div>
+
+  <!-- CANECA TÉRMICA -->
+  <div class="card">
+    <div class="tag">PERSONALIZÁVEL</div>
+    <img src="https://via.placeholder.com/400">
+    <h2>Caneca Térmica Personalizada 1200ml</h2>
+    <p>Quente ou frio por horas • Ideal para presente</p>
+    <div class="rating">⭐ 4,9 • 497 avaliações • 990 vendidos</div>
+    <div class="price">
+      <span class="old">R$99,99</span>
+      <span class="new">R$73,99</span>
+    </div>
+    <a href="SEU_LINK_AFILIADO" target="_blank">COMPRAR NA SHOPEE</a>
+  </div>
+
+</section>
+
+<footer>
+⚡ Frete grátis acima de R$10 • Até 12x no cartão
+</footer>
+
+</body>
+</html>
